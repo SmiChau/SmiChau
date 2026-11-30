@@ -5,7 +5,7 @@
 ### 💻 Computer Science Student | 📊 Data Science Enthusiast | 🐍 Python & Django Developer
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SmiChau/SmiChau/main/assets/smriti.png" width="280" alt="Girl coding" />
+  <img src="https://raw.githubusercontent.com/SmiChau/SmiChau/main/assets/smriti_waves.png" width="280" alt="Girl coding" />
 </p>
 
 
@@ -92,6 +92,7 @@ me.say_hi()
 <div align="center">
 
 
+<img src="https://streak-stats.demolab.com?user=SmiChau&theme=tokyonight&hide_border=true" height="170" />
 
 
 
